@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Enterprise Modernization Platform</title>
+    <link rel="stylesheet" href="dashboard-styles.css">
+</head>
+<body class="dashboard-container">
+    <div class="dashboard-wrapper">
+        <div class="dashboard-header">
+            <h1 class="dashboard-title">Smart Enterprise Modernization Platform</h1>
+            <div class="kill-switch-container">
+                <button class="kill-switch-button" aria-pressed="true">
+                    <span class="kill-switch-toggle"></span>
+                </button>
+                <span class="kill-switch-label">Kill Switch ON</span>
+            </div>
+        </div>
+
+        <!-- Metrics Cards -->
+        <div class="metrics-grid">
+            <div class="metric-card">
+                <h3 class="metric-title">Error %</h3>
+                <div class="metric-value-container">
+                    <span class="metric-value">2.4%</span>
+                    <span class="metric-status metric-status-ok">OK</span>
+                </div>
+            </div>
+            <div class="metric-card">
+                <h3 class="metric-title">Latency (ms)</h3>
+                <div class="metric-value-container">
+                    <span class="metric-value">142</span>
+                    <span class="metric-status metric-status-ok">OK</span>
+                </div>
+            </div>
+            <div class="metric-card">
+                <h3 class="metric-title">Status</h3>
+                <div class="metric-value-container">
+                    <span class="metric-value">Operational</span>
+                    <span class="metric-status metric-status-ok">OK</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Migration Control Panel -->
+        <div class="control-panel">
+            <h2 class="control-panel-title">Migration Control Panel</h2>
+            <div class="control-buttons">
+                <button class="control-button">
+                    Apply Changes
+                </button>
+                <button class="control-button control-button-secondary">
+                    Shadow Mode
+                </button>
+                <button class="control-button control-button-secondary">
+                    Reset All
+                </button>
+            </div>
+        </div>
+
+        <!-- Active Routes -->
+        <div class="routes-container">
+            <h2 class="routes-title">Active Routes</h2>
+            <div class="routes-grid">
+                <div class="route-card">
+                    <div class="route-grid">
+                        <div class="route-endpoint">/api/users</div>
+                        <div class="route-target">user-service-v1</div>
+                        <div class="route-target">user-service-v2</div>
+                        <div class="route-slider-container">
+                            <input type="range" min="0" max="100" value="30" class="route-slider">
+                            <span class="route-percentage">30%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="route-card">
+                    <div class="route-grid">
+                        <div class="route-endpoint">/api/orders</div>
+                        <div class="route-target">order-service-v1</div>
+                        <div class="route-target">order-service-v2</div>
+                        <div class="route-slider-container">
+                            <input type="range" min="0" max="100" value="75" class="route-slider">
+                            <span class="route-percentage">75%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="route-card">
+                    <div class="route-grid">
+                        <div class="route-endpoint">/api/products</div>
+                        <div class="route-target">product-service-v1</div>
+                        <div class="route-target">product-service-v2</div>
+                        <div class="route-slider-container">
+                            <input type="range" min="0" max="100" value="50" class="route-slider">
+                            <span class="route-percentage">50%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

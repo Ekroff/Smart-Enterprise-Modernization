@@ -1,0 +1,256 @@
+/* Dashboard Styles for Smart Enterprise Modernization Platform */
+
+/* Roboto font import */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+/* Base styles */
+.dashboard-container {
+  min-height: 100vh;
+  background-color: #111827; /* gray-900 */
+  color: white;
+  font-family: 'Roboto', sans-serif;
+  padding: 1rem;
+}
+
+.dashboard-wrapper {
+  max-width: 80rem; /* max-w-6xl */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Header styles */
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem; /* mb-8 */
+}
+
+.dashboard-title {
+  font-size: 1.5rem; /* text-2xl */
+  font-weight: 700; /* font-bold */
+}
+
+/* Kill Switch */
+.kill-switch-container {
+  position: absolute;
+  top: 1rem; /* top-4 */
+  right: 1rem; /* right-4 */
+  display: flex;
+  align-items: center;
+}
+
+.kill-switch-button {
+  position: relative;
+  display: inline-flex;
+  height: 1.5rem; /* h-6 */
+  width: 2.75rem; /* w-11 */
+  align-items: center;
+  border-radius: 9999px; /* rounded-full */
+  background-color: #ef4444; /* red-500 */
+  transition-property: background-color;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+.kill-switch-button:focus {
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.5); /* focus:ring-blue-500 */
+}
+
+.kill-switch-toggle {
+  display: inline-block;
+  height: 1rem; /* h-4 */
+  width: 1rem; /* w-4 */
+  transform: translateX(1.5rem); /* translate-x-6 */
+  border-radius: 9999px; /* rounded-full */
+  background-color: white;
+  transition-property: transform;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+.kill-switch-label {
+  margin-left: 0.5rem; /* ml-2 */
+  color: white;
+  font-size: 0.875rem; /* text-sm */
+  font-weight: 500; /* font-medium */
+}
+
+/* Metrics Cards */
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 1rem; /* gap-4 */
+  margin-bottom: 2rem; /* mb-8 */
+}
+
+@media (min-width: 768px) {
+  .metrics-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.metric-card {
+  background-color: #1f2937; /* gray-800 */
+  padding: 1rem; /* p-4 */
+  border-radius: 1rem; /* rounded-2xl */
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); /* shadow-md */
+}
+
+.metric-title {
+  color: #9ca3af; /* gray-400 */
+  font-size: 0.875rem; /* text-sm */
+  font-weight: 500; /* font-medium */
+  margin-bottom: 0.25rem; /* mb-1 */
+}
+
+.metric-value-container {
+  display: flex;
+  align-items: baseline;
+}
+
+.metric-value {
+  color: white;
+  font-size: 1.5rem; /* text-2xl */
+  font-weight: 700; /* font-bold */
+}
+
+.metric-status {
+  margin-left: 0.5rem; /* ml-2 */
+  font-size: 0.75rem; /* text-xs */
+  padding: 0.25rem 0.5rem; /* px-2 py-1 */
+  border-radius: 9999px; /* rounded-full */
+}
+
+.metric-status-ok {
+  background-color: rgba(16, 185, 129, 0.2); /* bg-green-500/20 */
+  color: #34d399; /* text-green-400 */
+}
+
+/* Migration Control Panel */
+.control-panel {
+  background-color: #1f2937; /* gray-800 */
+  padding: 1rem; /* p-4 */
+  border-radius: 1rem; /* rounded-2xl */
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); /* shadow-md */
+  margin-bottom: 2rem; /* mb-8 */
+}
+
+.control-panel-title {
+  font-size: 1.25rem; /* text-xl */
+  font-weight: 700; /* font-bold */
+  margin-bottom: 1rem; /* mb-4 */
+}
+
+.control-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem; /* gap-4 */
+}
+
+.control-button {
+  background-color: #3b82f6; /* bg-blue-600 */
+  color: white;
+  padding: 0.5rem 1rem; /* px-4 py-2 */
+  border-radius: 0.5rem; /* rounded-lg */
+  transition-property: background-color;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+  border: none;
+  cursor: pointer;
+}
+
+.control-button:hover {
+  background-color: #2563eb; /* hover:bg-blue-700 */
+}
+
+.control-button-secondary {
+  background-color: #374151; /* bg-gray-700 */
+}
+
+.control-button-secondary:hover {
+  background-color: #4b5563; /* hover:bg-gray-600 */
+}
+
+/* Active Routes */
+.routes-container {
+  background-color: #1f2937; /* gray-800 */
+  padding: 1rem; /* p-4 */
+  border-radius: 1rem; /* rounded-2xl */
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); /* shadow-md */
+}
+
+.routes-title {
+  font-size: 1.25rem; /* text-xl */
+  font-weight: 700; /* font-bold */
+  margin-bottom: 1rem; /* mb-4 */
+}
+
+.routes-grid {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 0.5rem; /* gap-2 */
+}
+
+.route-card {
+  background-color: #1f2937; /* gray-800 */
+  padding: 1rem; /* p-4 */
+  border-radius: 1rem; /* rounded-2xl */
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); /* shadow-md */
+  margin-bottom: 1rem; /* mb-4 */
+}
+
+.route-grid {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 1rem; /* gap-4 */
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .route-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.route-endpoint {
+  color: white;
+  font-weight: 500; /* font-medium */
+}
+
+.route-target {
+  color: #d1d5db; /* gray-300 */
+  font-size: 0.875rem; /* text-sm */
+}
+
+.route-slider-container {
+  display: flex;
+  align-items: center;
+}
+
+.route-slider {
+  width: 100%;
+  height: 0.5rem; /* h-2 */
+  background-color: #374151; /* gray-700 */
+  border-radius: 0.5rem; /* rounded-lg */
+  appearance: none;
+  cursor: pointer;
+}
+
+.route-slider::-webkit-slider-thumb {
+  appearance: none;
+  height: 1rem;
+  width: 1rem;
+  border-radius: 9999px;
+  background-color: #3b82f6; /* blue-500 */
+  cursor: pointer;
+}
+
+.route-percentage {
+  margin-left: 0.75rem; /* ml-3 */
+  color: white;
+  width: 2.5rem; /* w-10 */
+}

@@ -1,0 +1,32 @@
+{
+  "routes": [
+    {
+      "path": "/api/products",
+      "legacy_target": "legacy_service",
+      "modern_target": "modern_service",
+      "percentage": 100,
+      "shadow_mode": false
+    },
+    {
+      "path": "/api/users",
+      "legacy_target": "legacy_service",
+      "modern_target": "modern_service",
+      "percentage": 50,
+      "shadow_mode": false
+    },
+    {
+      "path": "/api/orders",
+      "legacy_target": "legacy_service",
+      "modern_target": "modern_service",
+      "percentage": 30,
+      "shadow_mode": false
+    }
+  ],
+  "shadow_routes": [
+    {
+      "path": "/api/analytics",
+      "legacy_target": "legacy_service",
+      "modern_target": "modern_service"
+    }
+  ]
+}
